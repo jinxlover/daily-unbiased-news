@@ -1,225 +1,558 @@
 {
-  "lastUpdate": "2026-12-18T01:41:28.309002Z",
+  "lastUpdate": "2026-12-18T07:18:54.538450Z",
   "news": {
     "Gaming": [
       {
-        "title": "Only Once: The Egg [Free] [Action]",
-        "link": "https://duualmind.itch.io/only-once-the-egg",
+        "title": "Midnight Switchboard [Free] [Puzzle]",
+        "link": "https://fengjia666.itch.io/midnight-switchboard",
+        "description": "Match the calls by ear or by sight. Twelve cords bring a town together for the midnight chimes.",
+        "pubDate": "2026-12-18T07:09:26Z",
+        "source": "fengjia666.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzOTgzLnBuZw==/315x250%23c/rKntT5.png",
+        "bias": 0
+      },
+      {
+        "title": "CRATE GAMBIT [$4.99] [Strategy] [Windows] [macOS] [Linux]",
+        "link": "https://nsmgames.itch.io/crate-gambit",
+        "description": "Scan sealed cargo lots, flip them unopened to mystery brokers, or crack them open for 3× combos before rent is due!",
+        "pubDate": "2026-12-18T07:08:59Z",
+        "source": "nsmgames.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzODg3LnBuZw==/315x250%23c/pXzSFg.png",
+        "bias": 0
+      },
+      {
+        "title": "Stellar Merge [Free] [Puzzle]",
+        "link": "https://wang-feng.itch.io/stellar-merge",
+        "description": "Drop planets, merge matching worlds, and evolve from stardust all the way to the Sun.",
+        "pubDate": "2026-12-18T07:06:27Z",
+        "source": "wang-feng.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzNzE1LnBuZw==/315x250%23c/Vp2Svp.png",
+        "bias": 0
+      },
+      {
+        "title": "Sneaker Glow Up [Free] [Simulation]",
+        "link": "https://alx-zx4.itch.io/sneaker-glow-up",
+        "description": "Scrub, spray and restore a muddy sneaker back to brand new!",
+        "pubDate": "2026-12-18T07:01:40Z",
+        "source": "alx-zx4.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzNDM2LnBuZw==/315x250%23c/wJ9vAd.png",
+        "bias": 0
+      },
+      {
+        "title": "One More Biscuit [Free] [Puzzle]",
+        "link": "https://fengjia666.itch.io/one-more-biscuit",
+        "description": "A late guest at the bakery. Three trays of gingerbread. Can you squeeze in one more bear?",
+        "pubDate": "2026-12-18T07:01:30Z",
+        "source": "fengjia666.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzNDY3LnBuZw==/315x250%23c/vapVLQ.png",
+        "bias": 0
+      },
+      {
+        "title": "Undead & Unemployed [Free] [Role Playing]",
+        "link": "https://zabel8484.itch.io/undead-unemployed",
+        "description": "Laid off. Bitten. Still expected at the 9am meeting. A DS-style zombie office-comedy RPG.",
+        "pubDate": "2026-12-18T07:00:32Z",
+        "source": "zabel8484.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzMjY4LnBuZw==/315x250%23c/XRIXmc.png",
+        "bias": 0
+      },
+      {
+        "title": "One Bell, Every Note [Free] [Rhythm]",
+        "link": "https://mwondertales.itch.io/one-bell-every-note",
+        "description": "Ring the right melody. Open the door.",
+        "pubDate": "2026-12-18T07:00:31Z",
+        "source": "mwondertales.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzNDE3LnBuZw==/315x250%23c/MFHj2c.png",
+        "bias": 0
+      },
+      {
+        "title": "MONA: Guardianes del Pasaje [Free]",
+        "link": "https://mona-island.itch.io/mona-guardianes-del-pasaje",
+        "description": "Exploración 3D, conservación y humor caribeño en Isla de Mona, Puerto Rico.",
+        "pubDate": "2026-12-18T07:00:28Z",
+        "source": "mona-island.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzNDQyLmpwZw==/315x250%23c/8rt6Lm.jpg",
+        "bias": 0
+      },
+      {
+        "title": "ImpactLab Offline [$9.00]",
+        "link": "https://esoral.itch.io/impactlab-offline",
+        "description": "The Cairn S23 soft-body sandbox, ready to open offline.",
+        "pubDate": "2026-12-18T07:00:20Z",
+        "source": "esoral.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzMzUyLnBuZw==/315x250%23c/9iYjzr.png",
+        "bias": 0
+      },
+      {
+        "title": "High School Simulator 2018 PowerPoint [Free] [Simulation] [Windows] [macOS] [Android]",
+        "link": "https://yanabon.itch.io/high-school-simulator-2018-powerpoint",
+        "description": "Hi",
+        "pubDate": "2026-12-18T06:57:35Z",
+        "source": "yanabon.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzMTU3LmpwZw==/315x250%23c/0y2LW%2B.jpg",
+        "bias": 0
+      },
+      {
+        "title": "Bento - Free Demo [Free] [Action]",
+        "link": "https://oyaag.itch.io/bento",
+        "description": "A cat and a pug vs a gang of angry sushi. Play the free demo in your browser.",
+        "pubDate": "2026-12-18T06:55:22Z",
+        "source": "oyaag.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzMDcxLmpwZw==/315x250%23c/KnQJ14.jpg",
+        "bias": 0
+      },
+      {
+        "title": "Cake Tower [Free] [Puzzle]",
+        "link": "https://badalshrestha.itch.io/cake-tower",
         "description": "",
-        "pubDate": "2026-12-18T01:38:35Z",
-        "source": "duualmind.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4Mzg2LnBuZw==/315x250%23c/2EXtjc.png",
+        "pubDate": "2026-12-18T06:54:13Z",
+        "source": "badalshrestha.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzMDQ3LnBuZw==/315x250%23c/SFkCVK.png",
         "bias": 0
       },
       {
-        "title": "Under The Sea [Free]",
-        "link": "https://vinjop.itch.io/nderthesea",
+        "title": "Elina: Return of Succubus [Free] [Interactive Fiction] [Windows]",
+        "link": "https://sharanagoudapatila.itch.io/elina-return-of-succubus",
+        "description": "A succubus, an open world, and a brawler where hits land on the enemy you face. Adult, uncensored demo.",
+        "pubDate": "2026-12-18T06:53:27Z",
+        "source": "sharanagoudapatila.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzMDM1LmpwZw==/315x250%23c/0uQgee.jpg",
+        "bias": 0
+      },
+      {
+        "title": "No mercy game [Free] [Action]",
+        "link": "https://edgarsmok.itch.io/no-mercy",
         "description": "",
-        "pubDate": "2026-12-18T01:38:11Z",
-        "source": "vinjop.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4NDQyLnBuZw==/315x250%23c/iVKrVf.png",
+        "pubDate": "2026-12-18T06:52:54Z",
+        "source": "edgarsmok.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzMzY0LnBuZw==/315x250%23c/T8%2Ftbw.png",
         "bias": 0
       },
       {
-        "title": "Morning Without the Cloak(망토를 벗는 아침) [Free] [Interactive Fiction]",
-        "link": "https://sukgames.itch.io/morning-without-the-cloak",
-        "description": "A tiny story of courage about Lumi, a firefly in an invisible cloak",
-        "pubDate": "2026-12-18T01:34:05Z",
-        "source": "sukgames.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4MzM5LnBuZw==/315x250%23c/1hKIK7.png",
+        "title": "Idle Bakery Empire [Free] [Simulation]",
+        "link": "https://muhammadzaman.itch.io/idle-bakery-empire",
+        "description": "Tap the croissant, buy 12 bakery stations, serve orders, climb 12 ranks and prestige for Golden Whisks!",
+        "pubDate": "2026-12-18T06:51:09Z",
+        "source": "muhammadzaman.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzNzQ3LnBuZw==/315x250%23c/toDT7g.png",
         "bias": 0
       },
       {
-        "title": "Game Demo [Free] [Platformer]",
-        "link": "https://28eestone.itch.io/game-demo",
+        "title": "Tower Heroes [Free] [Strategy] [Windows]",
+        "link": "https://matpex.itch.io/tower-heroes",
         "description": "",
-        "pubDate": "2026-12-18T01:32:27Z",
-        "source": "28eestone.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4MjIyLnBuZw==/315x250%23c/w6ClUy.png",
+        "pubDate": "2026-12-18T06:48:25Z",
+        "source": "matpex.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzNTk3LnBuZw==/315x250%23c/eNm0ec.png",
         "bias": 0
       },
       {
-        "title": "Midnight Dread [Free] [Survival]",
-        "link": "https://beready.itch.io/midnight-dread",
-        "description": "Four short one-button horror games in your browser: a ghost train, a village gate, a haunted lift and a midnight ferry.",
-        "pubDate": "2026-12-18T01:31:26Z",
-        "source": "beready.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4Mzg5LnBuZw==/315x250%23c/8Wlrri.png",
+        "title": "Cat Restaurant [Free] [Simulation]",
+        "link": "https://chen-yulong.itch.io/cat-restaurant",
+        "description": "Tap where your cat chef should go! Chop, cook and serve cute cat guests — solo or online co-op with a friend.",
+        "pubDate": "2026-12-18T06:45:29Z",
+        "source": "chen-yulong.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYyOTg4LnBuZw==/315x250%23c/qn%2FVZq.png",
         "bias": 0
       },
       {
-        "title": "屋頂小貓跳 [Free] [Platformer]",
-        "link": "https://dadawang.itch.io/rooftop-cat-jump",
-        "description": "夜晚屋頂一鍵跳躍，跳過煙囪、收集小魚乾，你能跑多遠？",
-        "pubDate": "2026-12-18T01:31:06Z",
-        "source": "dadawang.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4MTk1LnBuZw==/315x250%23c/1rOG8X.png",
+        "title": "Equidistância [Free] [Educational] [Windows]",
+        "link": "https://otaviokmkm.itch.io/equidistancia",
+        "description": "O Brasil na gangorra entre Washington e Berlim, de 1939 a 1942.",
+        "pubDate": "2026-12-18T06:45:05Z",
+        "source": "otaviokmkm.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYyNTkzLnBuZw==/315x250%23c/RQFFHK.png",
         "bias": 0
       },
       {
-        "title": "Overclocked [Free] [Platformer] [Windows]",
-        "link": "https://duhvyn.itch.io/overclocked",
+        "title": "trustme [Free] [Platformer]",
+        "link": "https://computeruser.itch.io/trustme",
+        "description": "Level design poem made with wareware",
+        "pubDate": "2026-12-18T06:38:26Z",
+        "source": "computeruser.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYyNTg1LnBuZw==/315x250%23c/fJyIwc.png",
+        "bias": 0
+      },
+      {
+        "title": "Chip Brawl 3D — 112 Chips Brawl in a 3D Arena [Free]",
+        "link": "https://weipei-offical.itch.io/chip-brawl-3d",
+        "description": "Pick a chip, hold J to attack, watch your heat and crush enemies. 112 chips, Battle Pass, 1000 achievements.",
+        "pubDate": "2026-12-18T06:35:26Z",
+        "source": "weipei-offical.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzMDg3LnBuZw==/315x250%23c/uE2ipC.png",
+        "bias": 0
+      },
+      {
+        "title": "Alien Quest: Eve [Free] [Action] [Windows]",
+        "link": "https://ashokrevani.itch.io/alien-quest-eve",
+        "description": "A side-scrolling metroidvania: one agent, a ship full of alien specimens, three objectives, ninety seconds to leave.",
+        "pubDate": "2026-12-18T06:30:17Z",
+        "source": "ashokrevani.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYxODIyLnBuZw==/315x250%23c/K3W2aq.png",
+        "bias": 0
+      },
+      {
+        "title": "Puzzler [Free] [Puzzle]",
+        "link": "https://michaelsweet.itch.io/puzzler",
+        "description": "A retro 8-bit word-puzzle game show. Spin the wheel, buy vowels, solve the phrase. Solo or multiplayer..",
+        "pubDate": "2026-12-18T06:13:57Z",
+        "source": "michaelsweet.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTYzNTEwLnBuZw==/315x250%23c/H4xMEl.png",
+        "bias": 0
+      },
+      {
+        "title": "neverland [Free]",
+        "link": "https://ninja-entertanment.itch.io/neverland",
         "description": "",
-        "pubDate": "2026-12-18T01:30:31Z",
-        "source": "duhvyn.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4MTU1LnBuZw==/315x250%23c/dk1HPA.png",
-        "bias": 0
-      },
-      {
-        "title": "2027 Planner Sticker Book — 101 Functional Digital Stickers [$6.90] [Other]",
-        "link": "https://anvilforge.itch.io/2027-planner-sticker-book",
-        "description": "101 functional planner stickers — transparent PNGs + a 15-page sticker book PDF for GoodNotes and Notability.",
-        "pubDate": "2026-12-18T01:29:26Z",
-        "source": "anvilforge.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4MTk0LnBuZw==/315x250%23c/y%2FLSr1.png",
-        "bias": 0
-      },
-      {
-        "title": "Scav Protocol [Free] [Shooter]",
-        "link": "https://wildinterloper.itch.io/scav-protocol",
-        "description": "Scavenge a dying planet, fight your way back to orbit, and uncover why the Empire left you behind.",
-        "pubDate": "2026-12-18T01:29:04Z",
-        "source": "wildinterloper.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4MDAwLnBuZw==/315x250%23c/p8%2B%2BXk.png",
-        "bias": 0
-      },
-      {
-        "title": "地鼠敲敲樂 [Free] [Action]",
-        "link": "https://dadawang.itch.io/mole-whack-fun",
-        "description": "30 秒敲地鼠！金色 +50、連擊加倍，戴炸彈帽的千萬別敲。",
-        "pubDate": "2026-12-18T01:28:15Z",
-        "source": "dadawang.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4MDQzLnBuZw==/315x250%23c/LB3kS0.png",
-        "bias": 0
-      },
-      {
-        "title": "kiwuaso celulares [Free] [Android]",
-        "link": "https://kiwuaso.itch.io/kiwuaso-celulares",
-        "description": "",
-        "pubDate": "2026-12-18T01:27:07Z",
-        "source": "kiwuaso.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ3OTkyLnBuZw==/315x250%23c/ilXGT%2B.png",
-        "bias": 0
-      },
-      {
-        "title": "DigAnTheft-Demo [Free] [Role Playing] [Windows]",
-        "link": "https://erdemt1.itch.io/digantheft-demo",
-        "description": "",
-        "pubDate": "2026-12-18T01:25:11Z",
-        "source": "erdemt1.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4MDE0LmpwZWc=/315x250%23c/aD5fzD.jpeg",
-        "bias": 0
-      },
-      {
-        "title": "水果切切樂 [Free] [Action]",
-        "link": "https://dadawang.itch.io/fruit-slice-fun",
-        "description": "滑動切開拋上來的水果，連切 combo 加分，千萬別切到炸彈！45 秒挑戰最高分。",
-        "pubDate": "2026-12-18T01:25:08Z",
-        "source": "dadawang.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ3OTQyLnBuZw==/315x250%23c/pf64SE.png",
-        "bias": 0
-      },
-      {
-        "title": "Run Security.exe (protoype) [Free] [Adventure]",
-        "link": "https://noelderoij.itch.io/run-securityexe-protoype",
-        "description": "",
-        "pubDate": "2026-12-18T01:24:36Z",
-        "source": "noelderoij.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4MzY3LnBuZw==/315x250%23c/MWh0ch.png",
-        "bias": 0
-      },
-      {
-        "title": "Gallian Pride [Free] [Other]",
-        "link": "https://s4pph1r3.itch.io/gallian-pride-a-game-about",
-        "description": "A game about policing and protesting",
-        "pubDate": "2026-12-18T01:21:37Z",
-        "source": "s4pph1r3.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4MTg5LnBuZw==/315x250%23c/ZyGWPs.png",
-        "bias": 0
-      },
-      {
-        "title": "Kip's Arctic Quest [Free]",
-        "link": "https://learninguntangled.itch.io/kips-arctic-adventure",
-        "description": "A 3D Arctic adventure where young explorers discover how animals and plants survive",
-        "pubDate": "2026-12-18T01:21:14Z",
-        "source": "learninguntangled.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4MzA3LmpwZw==/315x250%23c/ymZRae.jpg",
-        "bias": 0
-      },
-      {
-        "title": "Timber Outpost [Free] [Strategy]",
-        "link": "https://rpethick0207.itch.io/timber-outpost",
-        "description": "Defend two roads with towers, timber barricades, and elemental upgrades in a 100-level tower defense campaign.",
-        "pubDate": "2026-12-18T01:20:14Z",
-        "source": "rpethick0207.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ3Njg4LmpwZw==/315x250%23c/H92vy9.jpg",
-        "bias": 0
-      },
-      {
-        "title": "PETTAN PANIC! [$2.00] [Rhythm]",
-        "link": "https://junds.itch.io/pettan-panic",
-        "description": "Pound the mochi on the beat! A 60-second New Year rhythm game.",
-        "pubDate": "2026-12-18T01:19:09Z",
-        "source": "junds.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ3NjM5LnBuZw==/315x250%23c/UZfh1g.png",
-        "bias": 0
-      },
-      {
-        "title": "Cirineu [Free] [Adventure] [Windows]",
-        "link": "https://alm-aba.itch.io/cirineu",
-        "description": "Você é o Cirineu: faça a história bíblica acontecer.",
-        "pubDate": "2026-12-18T01:15:18Z",
-        "source": "alm-aba.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ3Mzk0LnBuZw==/315x250%23c/rDPzQZ.png",
-        "bias": 0
-      },
-      {
-        "title": "Mi Granja Cozy — Complete Cozy Farm Template for Godot 4 [$19.99]",
-        "link": "https://ortega-games.itch.io/mi-granja-cozy",
-        "description": "A complete, playable cozy farm for Godot 4: plant, water, grow, harvest, sell — day cycle and autosave included.",
-        "pubDate": "2026-12-18T01:13:57Z",
-        "source": "ortega-games.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4NDgzLnBuZw==/315x250%23c/GTN%2FX%2F.png",
-        "bias": 0
-      },
-      {
-        "title": "Patang panga [Free] [Action]",
-        "link": "https://tnu-sni.itch.io/patang-panga",
-        "description": "Patang udao, taare batoro, kauwon se bacho, aur dusre patang kaat do!",
-        "pubDate": "2026-12-18T01:13:47Z",
-        "source": "tnu-sni.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ3ODA3LnBuZw==/315x250%23c/NBct1A.png",
-        "bias": 0
-      },
-      {
-        "title": "Gooburguer [Free] [Other]",
-        "link": "https://davd8468.itch.io/gooburguer",
-        "description": "Grace minigame",
-        "pubDate": "2026-12-18T01:08:59Z",
-        "source": "davd8468.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ4MDI2LmpwZw==/315x250%23c/0UM5Xr.jpg",
-        "bias": 0
-      },
-      {
-        "title": "Gilded Loom (《金梭织阵》) [Free] [Action]",
-        "link": "https://roguevariable.itch.io/gilded-loom",
-        "description": "Weave golden silk loops to cinch swarms into embroidered blooms, or pin strings and dash-pluck piercing guzheng volleys.",
-        "pubDate": "2026-12-18T01:03:59Z",
-        "source": "roguevariable.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ3MzQ2LnBuZw==/315x250%23c/yXvdRE.png",
-        "bias": 0
-      },
-      {
-        "title": "Sky Swing | 飛天盪鞦韆 [Free]",
-        "link": "https://playformosa.itch.io/sky-swing",
-        "description": "Build momentum, let go, and see how far you can fly.",
-        "pubDate": "2026-12-18T00:33:09Z",
-        "source": "playformosa.itch.io",
-        "image": "https://img.itch.zone/aW1nLzM0MTQ1Njk4LnBuZw==/315x250%23c/QVekEM.png",
+        "pubDate": "2026-12-18T05:19:30Z",
+        "source": "ninja-entertanment.itch.io",
+        "image": "https://img.itch.zone/aW1nLzM0MTY0MDM4LnBuZw==/315x250%23c/TH46WN.png",
         "bias": 0
       }
     ],
     "World": [
+      {
+        "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+        "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+        "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+        "pubDate": "2026-12-18T07:06:04Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+        "bias": -1
+      },
+      {
+        "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+        "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+        "description": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+        "pubDate": "2026-12-18T07:05:36Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3008/live/96aaff20-faa6-11f1-85a8-35c443523bff.jpg",
+        "bias": -1
+      },
+      {
+        "title": "Death toll from India coal mine explosion rises to 42",
+        "link": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
+        "description": "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.",
+        "pubDate": "2026-12-18T06:40:21Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "Former Kosovo PM released after supporters violently confront police",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/former-kosovo-pm-released-after-supporters-violently-confront-police?traffic_source=rss",
+        "description": "Former Kosovo prime minister Ramush Haradinaj has been released after he slapped a ruling party lawmaker in the face.",
+        "pubDate": "2026-12-18T06:38:02Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "Everton crush Fleetwood Town’s League Cup dream to reach semifinals",
+        "link": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss",
+        "description": "Everton will face Man City in the last four as they seek to end a trophy drought stretching back more than 30 years.",
+        "pubDate": "2026-12-18T06:21:35Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
+        "link": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
+        "description": "Netflix wins US rights for the next two editions of the men's World Cup after a bidding war with broadcaster Fox.",
+        "pubDate": "2026-12-18T06:07:13Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "JD Vance is wrong about the NHS",
+        "link": "https://www.aljazeera.com/opinions/2026/12/18/jd-vance-is-wrong-about-the-nhs?traffic_source=rss",
+        "description": "The UK’s struggling healthcare system still has much to teach the US.",
+        "pubDate": "2026-12-18T06:05:51Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "Beyond the journey: Why migrants matter for MENA’s development",
+        "link": "https://www.aljazeera.com/opinions/2026/12/18/beyond-the-journey-why-migrants-matter-for-menas-development?traffic_source=rss",
+        "description": "On International Migrants Day, we must recognise migrants’ contributions to development.",
+        "pubDate": "2026-12-18T06:04:55Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "Can AI Break the Locks Protecting Your Data?",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss",
+        "description": "AI labs say they've found weaknesses in some of the cryptography that protects the internet.",
+        "pubDate": "2026-12-18T05:57:59Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "How much can a stadium change in 50 years?",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss",
+        "description": "Khalifa International Stadium, Qatar’s first international sports venue, began with 20,000-seats in the 70s.",
+        "pubDate": "2026-12-18T05:49:56Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+        "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+        "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+        "pubDate": "2026-12-18T05:44:39Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+        "bias": -1
+      },
+      {
+        "title": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
+        "description": "Heavy rains have killed people and left hundreds homeless in Tanzania’s largest city, Dar es Salaam.",
+        "pubDate": "2026-12-18T05:37:03Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+        "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+        "description": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+        "pubDate": "2026-12-18T05:18:13Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg",
+        "bias": -1
+      },
+      {
+        "title": "Texas Tech QB Thomas Castellanos gets court order allowing him to play in CFP game vs. Miami - AP News",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0lQUTg1X0Q5OTNvRm5YeFF3eXU2MU02OFA0aEx0a0FZVl84RU5DdnViYTA1WW1aejJGM2Vwck0tcGxUQUtZa3BKcF9uN3pWSk1rQTFDS2NRcGJqQ19sUXlnVVlra1g3QUlxaFFZbEJScEFaeFRlUDEwaFBVZUFlcGNSSUNpMU1TV3ZQNTlxVzJvLWd5eHV1QV9KVHFXWm8?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T05:08:00Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
+      },
+      {
+        "title": "A strong rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck - AP News",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSUV6YUM3ZVI0elBGQmJjU0pDaHo4VEU1a0RLaTBiUURMUkVZXzliMU9RRDhHQnFwREhCQ1BaMmphTV94VnNuMUNndEc1LVdpbm5UV01URW16MktmN3hKemFXcHVhTVJiMmZJTW9FbjlfZFkzR09MckFCUEhrSkJpRF93Z1JGS1p3amtRck5md24wbGRYZ0pMcXdFSlpmRE1E?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T05:07:00Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
+      },
+      {
+        "title": "Europe’s far-right movements are gaining power. Can they work together?",
+        "link": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
+        "description": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.",
+        "pubDate": "2026-12-18T05:06:11Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWgzeXNtcGhPOGdjaWYtZmFMaFM1YWtqRWZZLU9CVjd5YXZSWWFlVENXdzZVR2NjUVdRWkF0VDlUdXpPVVVQNW14ZEdTSEluMVZCcXRxa0JXdzg2a2NtUUZ5d01yNHlGTElvYnpBRFdKYk9Jc19id2Z2SHNUdm91R0lFM3plQ1VidlYtbmJmZHpyWHpiQTYtR2czTWU2WEJKOGlfbXdEb2dDcTcyOGt5emZkMA?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T05:01:00Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
+      },
+      {
+        "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice - AP News",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T05:01:00Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
+      },
+      {
+        "title": "Taiwan receives 3 more delayed US fighter jets - AP News",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUZ3OUtEaHA4M1U5NS1EWFZKLXA1Uy1uWUdjRmEyOE9ZaVFsNTV6TzJBb0hLYVdMSVlEYXdsZVdQb2tUaW9VUmNWQzcwQWNzb3BuOHd3STNKazFpTXp0bjBIZFBsWGp1VzlZM2F2a3dJU1JuNWY4eElXc2YyUTR3OGZCeWdTV19abEJQSklPN3ZlWnM3SnE0?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T05:00:05Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
+      },
+      {
+        "title": "Israel advances approval for more settler homes in the West Bank, and other Mideast news - AP News",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTJReG5WQ0tUNEFJdTNXYTRMcW9manh0LWdMZmJPbVVmbXJ5WVdZdEtjb2NlRHc0RWh3NHFUb25HdXdaU250LUJJVXFaNWpUS1E0bWQ2Mi1mbE5JN3FqYmNzMXBWSEwxLU1vclpfMDBQM1UxQkREQ0lsMGNYM1dtZlpscFcyOGZ1ZDE5cW1yUHRuWklHZ2NQcWlXRTVucG1vdmRSUFdvWTVtU2pQZnZjOU56Vm8?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T04:59:00Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
+      },
+      {
+        "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+        "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+        "description": "Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson.",
+        "pubDate": "2026-12-18T04:54:09Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party - AP News",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUktkU3lqS0xaTW03U00xNXdOZTQ4RWx6c2RNdEJUVTRnZWN6OXVaZTdrWGUwZXlVREw2MFBWN2p6aG4yZmdwSFdrWjEtRWhDdUNnNmpCdlF4T2F4NnpOMWVXeFJUbFRMSmFCbWZ4cU1KczRkTTc5Q0VGcDdlM1V4bWJNa2N5R3U0Z29IcGFoS0c4SlVWS29meURyeTlrWjBwTUlpZWt2dy1Cd2h3SUhYaF85YzE?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T04:51:00Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
+      },
+      {
+        "title": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution - AP News",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlSUy1ReGphQWhpVVNCYUwyZTFZMmpsODlOd2lFRWZaSGpzbmloRXUteGloWk9oVUZWVVN4RVc3MHA3dTR3ZlR1ckx5cnVfRzN0eW1fZlktMy1wVFktZ3p5ZkRrQzFOdFZ6ZmFwSTY3WjhTNVpUaURzb2Q5ckc1cTlrVVdzcDRQYzBvWmg3NXhBQWNIQXRtay1SbHVYV2x5eXRTM1V3?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T04:32:00Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
+      },
+      {
+        "title": "Israelis block roads in violent anti-government protests",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+        "description": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+        "pubDate": "2026-12-18T03:53:14Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "Cuba strengthens defences as US military pressure mounts",
+        "link": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+        "description": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
+        "pubDate": "2026-12-18T03:46:28Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "DC sues over Trump administration efforts to ease approval process for president’s projects - AP News",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOamQwYWFDekJHZkpQdG04S3lXWmttemNQQS1YY0d3LWVjdTdBb2R3Vmt2RG5SUTdsWkFUTDZMOVI5c0xDbGZUZVl2R01aVXR0eHVqQXdMQlpxVmtFQVRaV2RzazZ0ay1OQnZXZHM4SmxRVjVDbFlVZlo5NklRcEVQRWxNTmFoY2F6SUJaLWhpeW0wSlo0RF9fRTBNVHJ0ZVRVdjdiSEF0VnhqQ3h4VHc?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T03:40:00Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
+      },
+      {
+        "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+        "link": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+        "description": "The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites.",
+        "pubDate": "2026-12-18T03:39:16Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "AP source: 2 LaGuardia controllers were suspended, not fired, for leaving early before crash - AP News",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHpIV2lDMS1ZeWZVV0hlSGl6eHQ1RlNmVU15OFRiNHpfZW9qTWNwa0hfdDFLYTRzYUlHcGR3RlZGYXJZU2tzNy1oSVlpekF0YWNKZDhlRC1CcmJrd2YzVGNaUFZERG52Z3YzUnZ0OEpiWlk2cVY2T25lUzVQMGVmdWpkcGNMakN0MzVXeDFzV3M3QzRnZi1HbHhlLUprZw?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T03:28:00Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
+      },
+      {
+        "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+        "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+        "description": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+        "pubDate": "2026-12-18T03:13:59Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f411/live/d4d5ac80-fa8a-11f1-bcc1-a7cb12f72d56.jpg",
+        "bias": -1
+      },
+      {
+        "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
+        "link": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
+        "description": "Unpaid wages and job losses expose the human cost of Zimbabwe's diamond crisis.",
+        "pubDate": "2026-12-18T03:11:46Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+        "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+        "description": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+        "pubDate": "2026-12-18T02:38:57Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
+        "bias": -1
+      },
+      {
+        "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
+        "link": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
+        "description": "Here is what to know about New York's juvenile justice laws and how they shape the cases of the three suspects.",
+        "pubDate": "2026-12-18T02:37:58Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "Rescue teams search for survivors after deadly landslide in Peru",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
+        "description": "Emergency crews and volunteers are digging through the rubble after a landslide of mud and rocks.",
+        "pubDate": "2026-12-18T02:33:21Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "Deliberations resume Friday at trial of US soldier who won $400K betting on Maduro's ouster - AP News",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaUpxSFkwOHFaTGU2NWUzQm45MlJSa1FHOW5ncFJqSVpsVVFjMDRQZ01DTUh2UEItRFNWMHlmMEttbGVteUtCN3hubGdwd2ZOVVdlSVpBUnZUeXBVQXM1dWROdTFHRy1aYkZZYUM4aUtoYnB5Nlk5VWFROVp3ZnVGQkUwVjcxTDQzTXgwYlM0d3hfVWFiczBhdG1QbnNWZ3c?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T02:20:00Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
+      },
+      {
+        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+        "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+        "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+        "pubDate": "2026-12-18T02:02:10Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg",
+        "bias": -1
+      },
+      {
+        "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
+        "link": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
+        "description": "The ruling removes her ankle monitor and lifts visitor restrictions but keeps her six-year corruption sentence intact.",
+        "pubDate": "2026-12-18T02:01:52Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
+      {
+        "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+        "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+        "description": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+        "pubDate": "2026-12-18T01:30:09Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1828/live/998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg",
+        "bias": -1
+      },
+      {
+        "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+        "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+        "description": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+        "pubDate": "2026-12-18T01:28:51Z",
+        "source": "aljazeera.com",
+        "image": "",
+        "bias": -1
+      },
       {
         "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
         "link": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
@@ -228,6 +561,15 @@
         "source": "aljazeera.com",
         "image": "",
         "bias": -1
+      },
+      {
+        "title": "Aaron Donald says his Rams comeback is 'not what I expected.' He's still fighting for sacks and wins - AP News",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ1RoTE9HVC1FNEZ6b29Na0lkSGU5RjNsLW9OemtsOHlIYVZnZzVaVFFManFZRkgydTJtZnZkZUJhMkJHLUhXTjVKR3JabGlZUUhOdTBsNVc4VEVkT3daYVkxYzVyclJVY3pHVDVMYnQ2T2lDOG84NjVRWFN4TDZDNEVCYw?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T01:06:00Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
       },
       {
         "title": "Republicans defy Trump and override veto to release Epstein files",
@@ -239,13 +581,22 @@
         "bias": -1
       },
       {
-        "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-        "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-        "description": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-        "pubDate": "2026-12-18T00:42:48Z",
-        "source": "bbc.co.uk",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
-        "bias": -1
+        "title": "FIFA announces Netflix wins US broadcast rights to the 2030 and 2034 men’s World Cups - AP News",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObzhoWmcwR0dfZ3hubkd1X3dmSlg5SWpOTXRZU29pNXk2YmN1MUVuVVZDNjFMdUZhWV9EVEpuS2RRN0N3TFNCNzEyU01SSE1FU2Flb2ZjTTNiLVB3Z3JHMW85SmhFY1EwX1FOM2JoS2Z6N1FNeVdhTDluVFkzb3NLajlNOA?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T00:56:00Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
+      },
+      {
+        "title": "Justice Department charges 5 in alleged scheme to sell US security clearances - AP News",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOXoyQkI0UGliOFRuUzlMX1FoX1hOamRMS3ZVYUNHdXFPNVVUU010ZnZGSDloOEZ0NmZqLW4xbzRPWWQ3Q2s2aDh6Nm52RjB3R0NzZ3djWG82OFJjeUFMQVFfdVFTRml2cDM0WXBYQ3pNblVzRGd3RDZoYUo3RGFtU1BUS1p3dS1OMjd4bDVZZ2hoZ1V0WFlGd0ljTTFxVDdvVXNwaQ?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T00:51:00Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
       },
       {
         "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
@@ -257,7 +608,7 @@
         "bias": -1
       },
       {
-        "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+        "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
         "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
         "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
         "pubDate": "2026-12-18T00:32:48Z",
@@ -284,6 +635,15 @@
         "bias": 0
       },
       {
+        "title": "California governor says he will commute 166 death sentences while awaiting court decision on others - AP News",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHYwRTVDbmhYcWo5SGdXbTB6Ykd5amRyalhJZktrYW02VktsU21ZSUc1MmhCOVRja3VLSlhJdzBnY0gwOEN6UkxydEhWdFVaTTV3dk52U0E3R0JnRlNoc0RpU3JaNnBlUDl4azR0ekpTRFZzNjNnZzE5WGNnY0JxNGtZSGxFSGZkd0lURXNKcFdQQkZ1TVdnMlZFUWVxOGc2RWtjMmR3?oc=5",
+        "description": "",
+        "pubDate": "2026-12-18T00:28:00Z",
+        "source": "news.google.com",
+        "image": "",
+        "bias": 0
+      },
+      {
         "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil - AP News",
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmFIMHJKb1BXVUdQTmt3dnFPc0JpR2ZuNlYzamhyVGNoZHExeDhUbDR3azdZTVZ5emdrMGwxYm55VjdoMGRxRTRFd2pSQmxBcnMzY25nRTlkWVRZR29zeGpSbVZ6VHpsdEhMV1ZXbHlfNzFLaEJTaDBhRmN2NW9RLTRuc2d2N01zUFgtZmdXckdHUVpQSlNnMEJvaUU4QnZJbHBTX1hB?oc=5",
         "description": "",
@@ -300,66 +660,69 @@
         "source": "aljazeera.com",
         "image": "",
         "bias": -1
-      },
+      }
+    ],
+    "Politics": [
       {
-        "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-        "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-        "description": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
-        "pubDate": "2026-12-18T00:17:57Z",
+        "title": "'Consensual' path to reforming House of Lords exists, PM tells BBC",
+        "link": "https://www.bbc.co.uk/news/articles/c9p8334mr34mo?at_medium=RSS&at_campaign=rss",
+        "description": "Andy Burnham says that no \"rewiring\" of the country can be done without changing the Upper Chamber, amid debate over his wide-ranging 10-year plan.",
+        "pubDate": "2026-12-18T06:23:33Z",
         "source": "bbc.co.uk",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60c4/live/eb11ca40-fa2d-11f1-83aa-1be806eb3ef7.jpg",
-        "bias": -1
-      },
-      {
-        "title": "Oklahoma’s Richard Glossip won’t return to prison over killing that put him close to execution - AP News",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlSUy1ReGphQWhpVVNCYUwyZTFZMmpsODlOd2lFRWZaSGpzbmloRXUteGloWk9oVUZWVVN4RVc3MHA3dTR3ZlR1ckx5cnVfRzN0eW1fZlktMy1wVFktZ3p5ZkRrQzFOdFZ6ZmFwSTY3WjhTNVpUaURzb2Q5ckc1cTlrVVdzcDRQYzBvWmg3NXhBQWNIQXRtay1SbHVYV2x5eXRTM1V3?oc=5",
-        "description": "",
-        "pubDate": "2026-12-18T00:12:00Z",
-        "source": "news.google.com",
-        "image": "",
-        "bias": 0
-      },
-      {
-        "title": "Justice Department charges 5 in ‘massive breach’ of security clearance system - AP News",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOXoyQkI0UGliOFRuUzlMX1FoX1hOamRMS3ZVYUNHdXFPNVVUU010ZnZGSDloOEZ0NmZqLW4xbzRPWWQ3Q2s2aDh6Nm52RjB3R0NzZ3djWG82OFJjeUFMQVFfdVFTRml2cDM0WXBYQ3pNblVzRGd3RDZoYUo3RGFtU1BUS1p3dS1OMjd4bDVZZ2hoZ1V0WFlGd0ljTTFxVDdvVXNwaQ?oc=5",
-        "description": "",
-        "pubDate": "2026-12-18T00:09:00Z",
-        "source": "news.google.com",
-        "image": "",
-        "bias": 0
-      },
-      {
-        "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-        "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-        "description": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
-        "pubDate": "2026-12-18T00:07:56Z",
-        "source": "aljazeera.com",
-        "image": "",
-        "bias": -1
-      },
-      {
-        "title": "Amazon versus Walmart – the race for faster delivery",
-        "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-        "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-        "pubDate": "2026-12-18T00:02:50Z",
-        "source": "bbc.co.uk",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
-        "bias": -1
-      },
-      {
-        "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-        "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-        "description": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
-        "pubDate": "2026-12-18T00:00:00Z",
-        "source": "aljazeera.com",
-        "image": "",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7903/live/07a3a690-fa71-11f1-bbfd-250119c492a3.jpg",
         "bias": -1
       }
     ],
-    "Politics": [],
-    "Tech": [],
-    "Science": [],
+    "Tech": [
+      {
+        "title": "Crypto thefts soar past $9bn to new high, researchers say",
+        "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+        "description": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+        "pubDate": "2026-12-18T02:13:28Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+        "bias": -1
+      }
+    ],
+    "Science": [
+      {
+        "title": "Heath's restoration to 'cut fire and flood risk'",
+        "link": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
+        "description": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
+        "pubDate": "2026-12-18T06:15:31Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b995/live/85f1c510-fa2e-11f1-89f2-4ff09550d950.jpg",
+        "bias": -1
+      },
+      {
+        "title": "Volunteers claim secrecy is slowing nurdle clean up",
+        "link": "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo?at_medium=RSS&at_campaign=rss",
+        "description": "Nurdle clean-up volunteers say they are not being told how decisions are made or how they can help.",
+        "pubDate": "2026-12-18T06:10:03Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf1e/live/1c866660-f986-11f1-8ec8-a5714a53bc30.jpg",
+        "bias": -1
+      },
+      {
+        "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+        "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+        "description": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
+        "pubDate": "2026-12-18T06:03:26Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28c5/live/09e54b10-fa22-11f1-91c1-c7d81c9d339a.jpg",
+        "bias": -1
+      }
+    ],
     "Business": [
+      {
+        "title": "'Judge me on the cost of living' says PM",
+        "link": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+        "description": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
+        "pubDate": "2026-12-18T06:00:23Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6e6/live/3431e7f0-fab0-11f1-857b-116d6e26972c.jpg",
+        "bias": -1
+      },
       {
         "title": "Why some cyclists run red lights - and what could stop them",
         "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
@@ -370,6 +733,34 @@
         "bias": -1
       }
     ],
-    "Culture": []
+    "Culture": [
+      {
+        "title": "Punk pioneers: The Undertones celebrate 50 years",
+        "link": "https://www.bbc.co.uk/news/articles/c5742pr9g773o?at_medium=RSS&at_campaign=rss",
+        "description": "With iconic hits including Teenage Kicks and My Perfect Cousin, the Undertones helped put Derry firmly on the musical map.",
+        "pubDate": "2026-12-18T07:13:45Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41d7/live/e5e3c8a0-f926-11f1-a15d-43558e374c22.jpg",
+        "bias": -1
+      },
+      {
+        "title": "Tales from the shelves of a 70-year literary legacy",
+        "link": "https://www.bbc.co.uk/news/articles/ckdd189m9q6do?at_medium=RSS&at_campaign=rss",
+        "description": "Tucked in on Ambleside's main street Fred's Bookshop has served the area for 70 years.",
+        "pubDate": "2026-12-18T06:05:43Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c2b/live/cad05070-fa0b-11f1-9bd3-41cc38a77406.jpg",
+        "bias": -1
+      },
+      {
+        "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+        "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+        "description": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+        "pubDate": "2026-12-18T00:42:47Z",
+        "source": "bbc.co.uk",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/d54eeae0-fa2c-11f1-89f2-4ff09550d950.jpg",
+        "bias": -1
+      }
+    ]
   }
 }
